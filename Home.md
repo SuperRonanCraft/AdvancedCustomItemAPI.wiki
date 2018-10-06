@@ -4,6 +4,6 @@ This wiki will help you learn how to use this API in other plugins!
 
 ## Important Resources
    * [Permissions](Permissions): View the full list of permissions
-   * [Placeholders](Placeholders): Placeholders with PlaceholderAPI
+   * [Placeholders](Placeholders): Placeholders which are added/supported
    * [Plugins](Plugins): View all plugins that use this API
 
