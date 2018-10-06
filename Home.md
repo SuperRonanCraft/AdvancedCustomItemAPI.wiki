@@ -9,7 +9,7 @@ This wiki will help you on how to create a menu and adding stuff like items with
 
 ## Other Resources
    * [Permissions](Permissions): View the full list of permissions
-   * [Placeholders](Placeholder): Placeholders with PlaceholderAPI
+   * [Placeholders](Placeholders): Placeholders with PlaceholderAPI
    * [All Files](All): View every default file
 
 <p align="center">
